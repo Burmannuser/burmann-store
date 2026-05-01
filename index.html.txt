@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Burmann Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Burmann Store</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#carrinho">Carrinho 🛒</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>Nova Coleção 2026</h2>
+  <p>Estilo, qualidade e atitude</p>
+</section>
+
+<section id="produtos" class="produtos">
+  <h2>Produtos</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/250">
+      <h3>Camiseta Premium</h3>
+      <p>R$ 79.90</p>
+      <button onclick="addCarrinho('Camiseta Premium', 79.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/250">
+      <h3>Calça Jeans</h3>
+      <p>R$ 149.90</p>
+      <button onclick="addCarrinho('Calça Jeans', 149.90)">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/250">
+      <h3>Jaqueta</h3>
+      <p>R$ 199.90</p>
+      <button onclick="addCarrinho('Jaqueta', 199.90)">Comprar</button>
+    </div>
+  </div>
+</section>
+
+<section id="carrinho" class="carrinho">
+  <h2>Seu Carrinho</h2>
+  <ul id="listaCarrinho"></ul>
+  <p id="total">Total: R$ 0.00</p>
+  <button onclick="finalizar()">Finalizar Compra</button>
+</section>
+
+<footer>
+  <p>© 2026 Burmann Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
